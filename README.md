@@ -431,11 +431,6 @@ AI-Powered-Meningioma-MRI-Analysis/
 <p align="center">
   <img src="outputs/Segmentation/1.png" width="100%" alt="Four-modality MRI segmentation quality-control output" />
 </p>
-
-<p align="center">
-  <img src="outputs/figures/02_task1_multicase_prediction_overlays.png" width="100%" alt="Multi-patient segmentation overlays" />
-</p>
-
 ### nnU-Net Training and Spatial Analysis
 
 <p align="center">

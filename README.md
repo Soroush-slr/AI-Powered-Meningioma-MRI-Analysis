@@ -429,7 +429,7 @@ AI-Powered-Meningioma-MRI-Analysis/
 ### 3D Segmentation Results
 
 <p align="center">
-  <img src="outputs/figures/01_task1_multimodal_segmentation_patient006.png" width="100%" alt="Four-modality MRI segmentation quality-control output" />
+  <img src="outputs/Segmentation/1.png" width="100%" alt="Four-modality MRI segmentation quality-control output" />
 </p>
 
 <p align="center">

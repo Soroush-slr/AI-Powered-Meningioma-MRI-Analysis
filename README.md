@@ -67,6 +67,61 @@ Unlike Task 1, this task uses the provided tumor and edema masks and does not re
 
 ---
 
+---
+
+# Project Architecture & Workflows
+
+The following diagrams provide a visual overview of the proposed AI framework, including the overall project architecture, the 3D segmentation pipeline, and the radiomics-based classification workflow.
+
+## 1. Overall Project Architecture
+
+<p align="center">
+  <img
+    src="outputs/Meningioma_AI_Professional_Flowcharts/00_project_overview.svg"
+    alt="Overall AI-Powered Meningioma MRI Analysis Architecture"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <em>Figure 1. Overall architecture of the proposed meningioma MRI analysis framework.</em>
+</p>
+
+---
+
+## 2. Task 1 — 3D Meningioma Segmentation Workflow
+
+<p align="center">
+  <img
+    src="outputs/Meningioma_AI_Professional_Flowcharts/01_task1_segmentation.svg"
+    alt="3D Meningioma Segmentation Pipeline"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <em>Figure 2. Modality-specific 3D nnU-Net v2 segmentation pipeline for tumor and peritumoral edema.</em>
+</p>
+
+---
+
+## 3. Task 2 — Radiomics-Based Classification Workflow
+
+<p align="center">
+  <img
+    src="outputs/Meningioma_AI_Professional_Flowcharts/02_task2_radiomics.svg"
+    alt="Radiomics-Based Histopathological Classification Pipeline"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <em>Figure 3. Radiomics feature extraction, feature selection, machine learning, and histopathological prediction workflow.</em>
+</p>
+
+---
+
+
 # Task 1 — 3D Meningioma Segmentation
 
 ## 1.1 Objective

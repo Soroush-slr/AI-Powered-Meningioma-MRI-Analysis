@@ -148,13 +148,7 @@ The segmentation workflow considers the following metrics:
 
 The notebook also implements an internal composite validation score to compare post-processing configurations:
 
-\[
-S=100\left(
-0.70D+
-\frac{0.20}{1+HD95/20}+
-\frac{0.10}{1+|RVD|/30}
-\right)
-\]
+\[S=100\left(0.70D+\frac{0.20}{1+HD95/20}+\frac{0.10}{1+|RVD|/30}\right)\]
 
 Here, RVD is expressed as a percentage.
 
@@ -431,6 +425,31 @@ AI-Powered-Meningioma-MRI-Analysis/
 │
 └── README.md
 ```
+## Visual Results
+<p align="center">
+  <img src="outputs/figures/task1_multimodal_overlay.png"
+       width="100%"
+       alt="Multimodal MRI segmentation results">
+</p>
+
+<p align="center">
+  <img src="outputs/figures/task1_training_curves.png"
+       width="90%"
+       alt="nnU-Net training curves">
+</p>
+
+<p align="center">
+  <img src="outputs/figures/task2_cv_scores.png"
+       width="85%"
+       alt="Radiomics classification cross-validation results">
+</p>
+
+<p align="center">
+  <img src="outputs/figures/task1_3d_slicer_render.png"
+       width="75%"
+       alt="3D meningioma segmentation visualization">
+</p>
+
 
 The repository focuses on source notebooks, methodology documentation and publication-safe visual evidence.
 

@@ -426,30 +426,35 @@ AI-Powered-Meningioma-MRI-Analysis/
 └── README.md
 ```
 ## Visual Results
+### 3D Segmentation Results
+
 <p align="center">
-  <img src="outputs/figures/task1_multimodal_overlay.png"
-       width="100%"
-       alt="Multimodal MRI segmentation results">
+  <img src="outputs/figures/01_task1_multimodal_segmentation_patient006.png" width="100%" alt="Four-modality MRI segmentation quality-control output" />
 </p>
 
 <p align="center">
-  <img src="outputs/figures/task1_training_curves.png"
-       width="90%"
-       alt="nnU-Net training curves">
+  <img src="outputs/figures/02_task1_multicase_prediction_overlays.png" width="100%" alt="Multi-patient segmentation overlays" />
+</p>
+
+### nnU-Net Training and Spatial Analysis
+
+<p align="center">
+  <img src="outputs/figures/03_task1_nnunet_training_progress.png" width="85%" alt="nnU-Net v2 training progress for T1, T2, ADC and FLAIR" />
 </p>
 
 <p align="center">
-  <img src="outputs/figures/task2_cv_scores.png"
-       width="85%"
-       alt="Radiomics classification cross-validation results">
+  <img src="outputs/figures/04_task1_spatial_gating_analysis.png" width="100%" alt="Spatial gating analysis" />
+</p>
+
+### Radiomics Classification Results
+
+<p align="center">
+  <img src="outputs/figures/05_task2_cv_scores.png" width="85%" alt="Task 2 cross-validation summary" />
 </p>
 
 <p align="center">
-  <img src="outputs/figures/task1_3d_slicer_render.png"
-       width="75%"
-       alt="3D meningioma segmentation visualization">
+  <img src="outputs/figures/06_task2_classification_metrics.png" width="90%" alt="Task 2 target-wise classification metrics" />
 </p>
-
 
 The repository focuses on source notebooks, methodology documentation and publication-safe visual evidence.
 

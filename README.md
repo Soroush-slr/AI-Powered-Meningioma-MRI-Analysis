@@ -574,8 +574,6 @@ Isensee, F., Jaeger, P. F., Kohl, S. A., Petersen, J., & Maier-Hein, K. H. (2021
 
 Nature Methods, 18, 203–211.
 
-https://doi.org/10.1038/s41592-020-01008-z
-
 **Relevant Tools**
 
 - [nnU-Net v2](https://github.com/MIC-DKFZ/nnUNet)

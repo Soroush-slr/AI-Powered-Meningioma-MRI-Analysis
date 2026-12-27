@@ -1,0 +1,11 @@
+# Task 1 — 3D nnU-Net v2 segmentation
+# Install inside the intended Google Colab runtime; do not blindly replace torch.
+# Verify PyTorch/CUDA compatibility before starting nnU-Net training.
+nnunetv2
+SimpleITK
+nibabel
+numpy
+pandas
+scipy
+matplotlib
+seaborn

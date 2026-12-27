@@ -1,0 +1,15 @@
+# Task 2 — MRI radiomics and classification
+SimpleITK
+nibabel
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+shap
+scikit-image
+scikit-learn
+joblib
+imbalanced-learn
+# Optional: the notebook has a built-in feature extractor fallback.
+pyradiomics

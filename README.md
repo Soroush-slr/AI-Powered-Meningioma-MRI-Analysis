@@ -203,7 +203,13 @@ The segmentation workflow considers the following metrics:
 
 The notebook also implements an internal composite validation score to compare post-processing configurations:
 
-\[S=100\left(0.70D+\frac{0.20}{1+HD95/20}+\frac{0.10}{1+|RVD|/30}\right)\]
+$$
+S = 100 \left(
+0.70D +
+\frac{0.20}{1 + HD95/20} +
+\frac{0.10}{1 + |RVD|/30}
+\right)
+$$
 
 Here, RVD is expressed as a percentage.
 
